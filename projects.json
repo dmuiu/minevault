@@ -1,0 +1,35 @@
+[
+  {
+    "id": "legacy-001",
+    "name": "Legacy Mod Project",
+    "author": "Autor original",
+    "original": "1.7.10",
+    "ported": "1.21.1",
+    "status": "În lucru",
+    "loader": "Fabric",
+    "description": "Proiect demonstrativ. Înlocuiește cu detaliile modului real.",
+    "download": ""
+  },
+  {
+    "id": "legacy-002",
+    "name": "Classic Mod Revival",
+    "author": "Autor original",
+    "original": "1.12.2",
+    "ported": "1.20.1",
+    "status": "Planificat",
+    "loader": "Forge",
+    "description": "Proiect demonstrativ. Înlocuiește cu detaliile modului real.",
+    "download": ""
+  },
+  {
+    "id": "legacy-003",
+    "name": "Old Era Port",
+    "author": "Autor original",
+    "original": "1.6.4",
+    "ported": "1.21.1",
+    "status": "Restaurat",
+    "loader": "NeoForge",
+    "description": "Proiect demonstrativ. Nu este un mod real disponibil la descărcare.",
+    "download": ""
+  }
+]

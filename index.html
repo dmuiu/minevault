@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="MINEVAULT — moduri Minecraft vechi readuse la viață pentru versiuni moderne.">
+  <title>MINEVAULT — Legacy Minecraft Mods</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MINEVAULT home"><span class="brand-mark">M</span><span>MINEVAULT</span></a>
+    <nav class="main-nav"><a class="active" href="#projects">Moduri</a><a href="#about">Despre proiect</a></nav>
+    <div class="top-actions"><span class="mode-pill"><i></i> Light mode</span><a class="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> MINECRAFT MOD PRESERVATION</div>
+        <h1>Modurile vechi<br><span>merită o viață nouă.</span></h1>
+        <p>Arhivăm și portăm moduri Minecraft abandonate către versiuni moderne. Aceleași idei clasice, compatibilitate nouă.</p>
+        <div class="hero-buttons"><a class="btn primary" href="#projects">Explorează modurile <span>→</span></a><a class="btn secondary" href="#about">Cum funcționează</a></div>
+        <div class="hero-meta"><span><b class="meta-icon">↻</b> Portări făcute manual</span><span><b class="meta-icon">◇</b> Proiect de preservare</span></div>
+      </div>
+      <div class="hero-art" aria-label="Minecraft-inspired block illustration">
+        <div class="art-glow"></div><div class="cube cube-back"></div><div class="cube cube-mid"></div><div class="cube cube-front"><div class="cube-top"></div><div class="cube-side"></div><div class="cube-face"><span class="pixel"></span><span class="pixel"></span><span class="pixel"></span><span class="pixel"></span></div></div>
+        <div class="art-label"><span class="label-dot"></span> LEGACY → MODERN</div>
+        <div class="float-tag tag-one">1.7.10 <span>→</span> 1.21.x</div><div class="float-tag tag-two">RESTORED</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="stat-total">03</strong><span>proiecte afișate</span></div><div><strong>1</strong><span>singur scop</span></div><div><strong>∞</strong><span>idei de readus</span></div>
+      <div class="stats-note">Nu este un modpack sau un marketplace general.<br><b>Doar moduri vechi, portate pentru versiuni noi.</b></div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="section-heading"><div><div class="eyebrow">COLECȚIA MINEVAULT</div><h2>Moduri restaurate</h2><p>Descoperă proiectele readuse la viață de MINEVAULT.</p></div><button class="add-btn" id="open-admin">＋ Adaugă proiect</button></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Caută un mod..." autocomplete="off"></label><select id="version-filter" aria-label="Filtrează după versiunea Minecraft"><option value="">Toate versiunile noi</option></select><select id="status-filter" aria-label="Filtrează după status"><option value="">Toate statusurile</option><option value="Restaurat">Restaurat</option><option value="În lucru">În lucru</option><option value="Planificat">Planificat</option></select><div class="results-count" id="results-count">3 proiecte</div></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><div class="empty-icon">⌕</div><h3>Niciun proiect găsit</h3><p>Încearcă alt termen sau elimină filtrele.</p><button class="btn secondary" id="clear-filters">Resetează filtrele</button></div>
+    </section>
+
+    <section class="about" id="about"><div class="about-icon">✳</div><div><div class="eyebrow">MISIUNEA NOASTRĂ</div><h2>Nu lăsăm modurile clasice în urmă.</h2><p>MINEVAULT se concentrează pe un singur lucru: preluarea modurilor Minecraft vechi și adaptarea lor pentru versiuni moderne, păstrând cât mai mult din experiența originală.</p></div><div class="about-points"><span>01 <b>Găsim</b> proiecte vechi</span><span>02 <b>Analizăm</b> codul și dependențele</span><span>03 <b>Portăm</b> către versiuni noi</span><span>04 <b>Publicăm</b> versiunea restaurată</span></div></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">M</span><span>MINEVAULT</span></a><span>Preserving Minecraft mod history, one port at a time.</span><span>© <span id="year"></span> MINEVAULT</span></footer>
+
+  <div class="modal-backdrop" id="detail-modal" hidden><div class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title"><button class="close" data-close="detail-modal">×</button><div id="detail-content"></div></div></div>
+  <div class="modal-backdrop" id="admin-modal" hidden><div class="modal admin-modal" role="dialog" aria-modal="true" aria-labelledby="admin-title"><button class="close" data-close="admin-modal">×</button><div class="eyebrow">ADMINISTRATOR</div><h2 id="admin-title">Adaugă un proiect</h2><p class="modal-intro">Completează detaliile modului portat. Datele se salvează în browser; exportă catalogul pentru publicare.</p><form id="project-form">
+    <div class="form-grid"><label>Numele modului<input name="name" required placeholder="Ex. Classic Machines"></label><label>Autor original<input name="author" required placeholder="Numele autorului"></label><label>Versiune originală<input name="original" required placeholder="1.7.10"></label><label>Versiune portată<input name="ported" required placeholder="1.21.1"></label><label>Status<select name="status"><option>În lucru</option><option>Restaurat</option><option>Planificat</option></select></label><label>Loader<input name="loader" placeholder="Fabric / Forge / NeoForge"></label></div>
+    <label class="full-label">Descriere<textarea name="description" rows="3" required placeholder="Ce aducea modul original și ce ai portat..."></textarea></label><label class="full-label">Link descărcare (opțional)<input name="download" type="url" placeholder="https://..."></label><div class="form-actions"><button type="button" class="btn secondary" id="export-json">Exportă catalogul JSON</button><button type="submit" class="btn primary">Salvează proiect</button></div>
+  </form></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
