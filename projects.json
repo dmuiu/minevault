@@ -1,0 +1,35 @@
+[
+  {
+    "id": "legacy-001",
+    "name": "Legacy Mod Project",
+    "author": "Original author",
+    "original": "1.7.10",
+    "ported": "1.21.1",
+    "status": "In progress",
+    "loader": "Fabric",
+    "description": "Demo entry. Replace this with details of the real mod port.",
+    "download": ""
+  },
+  {
+    "id": "legacy-002",
+    "name": "Classic Mod Revival",
+    "author": "Original author",
+    "original": "1.12.2",
+    "ported": "1.20.1",
+    "status": "Planned",
+    "loader": "Forge",
+    "description": "Demo entry. Replace this with details of the real mod port.",
+    "download": ""
+  },
+  {
+    "id": "legacy-003",
+    "name": "Old Era Port",
+    "author": "Original author",
+    "original": "1.6.4",
+    "ported": "1.21.1",
+    "status": "Restored",
+    "loader": "NeoForge",
+    "description": "Demo entry. Replace this with details of the real mod port.",
+    "download": ""
+  }
+]
